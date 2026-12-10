@@ -2,6 +2,6 @@
 
 <h1>The Time I Waste Since Born : </h1>
 
-<p> < 19 years, 5 months, 5 days, 21 hours, 48 minutes, 28 seconds > </p>
+<p> < 19 years, 5 months, 6 days, 10 hours, 0 minutes, 5 seconds > </p>
 
 </div>
